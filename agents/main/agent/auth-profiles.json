@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "profiles": {
+    "google:default": {
+      "type": "api_key",
+      "provider": "google",
+      "key": "8873726092:AAHd4_dzPsPdE_TdIvNeLDV-nbXCBmAQyVI"
+    }
+  }
+}

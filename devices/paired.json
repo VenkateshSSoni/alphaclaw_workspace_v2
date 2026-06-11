@@ -1,0 +1,31 @@
+{
+  "20d67a0ea419461d6520f51c49d31b77d3ca43cbdf6968c549b65bc4f9c5a215": {
+    "deviceId": "20d67a0ea419461d6520f51c49d31b77d3ca43cbdf6968c549b65bc4f9c5a215",
+    "publicKey": "Kcc8fO5C097_yIJmO8ZX9pnQWUx2KmDURqSRq3AkL40",
+    "platform": "linux",
+    "clientId": "cli",
+    "clientMode": "cli",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "2pUtLmDfP6QLTEXbF8ldgM1XB-yE7CIAY8SehZsyleY",
+        "role": "operator",
+        "scopes": [
+          "operator.pairing"
+        ],
+        "createdAtMs": 1781100565886
+      }
+    },
+    "createdAtMs": 1781100565886,
+    "approvedAtMs": 1781100565886
+  }
+}
